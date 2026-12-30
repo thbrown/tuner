@@ -7,6 +7,10 @@
       content="width=device-width,initial-scale=1,user-scalable=no"
     />
     <title>Online Tuner</title>
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -26,12 +30,13 @@
       Auto
       <input type="checkbox" checked />
     </label>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@9"></script>
-    <script src="https://cdn.jsdelivr.net/npm/aubiojs@0.1.1/build/aubio.min.js"></script>
+    <script src="lib/sweetalert2.all.min.js"></script>
+    <script src="lib/aubio.js"></script>
     <script src="tuner.js"></script>
     <script src="meter.js"></script>
     <script src="frequency-bars.js"></script>
     <script src="notes.js"></script>
     <script src="app.js"></script>
+    <script src="pwa.js"></script>
   </body>
 </html>
