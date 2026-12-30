@@ -1,5 +1,5 @@
 {
-  "id": "./",
+  "id": "/tuner/app/",
   "name": "Online Tuner",
   "short_name": "Tuner",
   "description": "Instrument tuner that works offline",

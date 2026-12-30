@@ -1,6 +1,6 @@
 // Bump VERSION whenever any file below changes, so installed copies update.
 const PREFIX = "tuner-";
-const VERSION = "1";
+const VERSION = "2";
 const CACHE = PREFIX + VERSION;
 const FILES = [
   "./",
